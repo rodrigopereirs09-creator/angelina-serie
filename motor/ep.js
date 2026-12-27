@@ -173,7 +173,8 @@ EPS.jantar={t:['O GOLPE DO','JANTAR DUPLO'],mus:9,sc:[
 {m:'win',L:[['R','Olha, aqui diz que ela não jantou.'],['C','Tadinha!'],['A','Terceiro tempo.']],f(e){kit();person('R',170,620,.85,{e,gx:.6,brow:.8});person('C',910,620,.85,{e,gx:-.6,gy:.6,brow:.9});at(540,1500,.94,0,()=>sit({fat:1.7,belly:1,pup:.6,lid:CUR.A>.1?.45:0,spark:CUR.A<.1,mouth:CUR.A>.1?undefined:'smile'}))}}]};
 // ---- motor
 const END={m:'end',d:2.9,L:[['A','Tchau, humano! Segue a gente!',.35]],f(e){rays('#a9d4d8','#bfe2e2',e);at(540,1440,1.02,0,()=>sit({pup:.7,lid:e>2?.45:bl(e),tail:sin(e*4),mouth:CUR.A>.1?undefined:'smile',tilt:.05*sin(e*3)}));txt('A VIDA SEGUNDO',540,250,92,'#fffaf0',{st:INK,sw:26,s:bk((e+.1)/.2)});txt('ANGELINA',540,390,178,'#f6c445',{st:INK,sw:34,s:bk((e-.05)/.22),r:-.02})}};
-const all=id=>EPS[id].sc.concat([END]);let VO={};
+// EPS.x.capa=(e,S)=>{desenho}: a tela final mostra a cena do episodio e o titulo dele, para a miniatura contar a historia
+const all=id=>EPS[id].sc.concat([EPS[id].capa?{...END,f(e,S){c.save();EPS[id].capa(e,S);c.restore();title(...EPS[id].t,Math.min(e+.3,1.5))}}:END]);let VO={};
 function plan(id){const v=VO[id]||[];let t=0;return all(id).map((s,i)=>{const S={a:[],b:[]};let q=.18;(s.L||[]).forEach((l,j)=>{q+=l[2]??(j?.16:.05);S.a.push(q);q+=(v[i]&&v[i][j]?v[i][j].d:l[1].length*.065);S.b.push(q)});S.d=Math.max(s.d||0,(s.L||[]).length?q+(s.m=='sleep'?.75:.42):0);S.d=Math.ceil(S.d*12)/12;S.t=t;t+=S.d;S.s=s;S.i=i;return S})}
 window.lines=()=>Object.fromEntries(Object.keys(EPS).map(k=>[k,all(k).map(s=>(s.L||[]).map(l=>[l[0],l[1]]))]));
 window.score=id=>{const p=plan(id);return{mus:EPS[id].mus,dur:p[p.length-1].t+p[p.length-1].d,sc:p.map(S=>({t:S.t,d:S.d,m:S.s.m,a:S.a,x:(S.s.x?S.s.x(S):[]).map(q=>[q[0],S.t+q[1]])}))}};

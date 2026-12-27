@@ -1,7 +1,7 @@
 # Como fazer um episódio de "A Vida Segundo Angelina"
 
 Público: adultos que têm gato. Humor da vida real com gato, sem cara de historinha infantil.
-Formato: vertical 1080x1920, 25 a 45 segundos, 6 a 8 cenas, 8 a 13 falas curtas.
+Formato: vertical 1080x1920, 25 a 30 segundos no total, já com a tela final (cerca de 3 s). 5 a 6 cenas, 6 a 9 falas curtas. Se passar de 32 segundos, cortar fala antes de publicar.
 
 ## Personagens
 - A = Angelina: gata cinza, peito e patas brancas, coleira vermelha. Sapeca, dona da casa, nunca culpada.
@@ -14,10 +14,13 @@ Só situações leves de casa e gato. Nada de marcas, famosos, política, religi
 
 ## Roteiro
 0. Escolher o tema em `ideias.md` antes de inventar outro, e marcar lá o episódio em que foi usado.
-1. Começar com ação ou frase forte no primeiro segundo. Título em 2 linhas curtas.
+1. Gancho: a cena 1 já mostra a Angelina aprontando ou diante do problema, com movimento no primeiro segundo. A primeira fala é dela, tem até 6 palavras e já entra no conflito. Proibido abrir com "Oi", "Boa noite", "Eu sou a Angelina", explicação do cenário, conversa só dos humanos ou tela escura e parada. Título em 2 linhas curtas.
+   - Bom: "Um centímetro." com a pata no copo. Ruim: "Boa noite. Eu sou a Angelina. E este é um copo."
+   - O título do vídeo no YouTube cria curiosidade e não entrega o final.
 2. Uma situação só, escalada em 3 passos, virada no fim. Pode citar episódios antigos (Cleide, a mosca).
 3. Não repetir tema nem fala de `episodios.md`. Falas inéditas e naturais, português do Brasil falado.
-4. A última cena (END, "Tchau, humano! Segue a gente!") entra sozinha.
+4. A última cena (END, "Tchau, humano! Segue a gente!") entra sozinha, com a capa do episódio ao fundo.
+5. Capa obrigatória: `EPS.novo.capa=(e,S)=>{...}` desenha o momento mais engraçado (Angelina grande + o objeto da história), sem contar a virada. O motor põe o título do episódio por cima. Assim a miniatura não sai igual em todos os vídeos. Deixar livre y de 130 a 460 (título) e de 1400 a 1600 (legenda).
 
 ## Passos
 1. Escrever `motor/novo.js` com `EPS.novo={t:[linha1,linha2],mus:0..9,sc:[cenas]}`. Exemplos completos de cena: `EPS.copo` até `EPS.jantar` em `motor/ep.js`.
@@ -32,7 +35,7 @@ Só situações leves de casa e gato. Nada de marcas, famosos, política, religi
    - Emoção em inglês entre colchetes no início do turno: [childlike, playful] [whispers] [giggles] [indignant] [laughs]. Os colchetes não vão para `novo.js`.
    - Só créditos grátis: `vidiq_daily_credits_claim` e depois `quoteOnly`. Teto de 12 créditos por episódio.
 3. Baixar o mp3 (assets.vidiq.com) e rodar `motor/fazer.sh fala.mp3 "dur1,dur2,..." NN-nome-do-episodio`.
-4. Abrir `motor/folha.jpg` e conferir: ninguém cortado, legenda legível, cena bate com a fala. Corrigir e rodar de novo.
+4. Abrir `motor/folha.jpg` e conferir: ninguém cortado, legenda legível, cena bate com a fala, a cena 1 cumpre o gancho e a tela final mostra a história. Corrigir e rodar de novo.
 5. Conferir as falas por transcrição (faster-whisper, modelo small). Fala que não bater é regravada ou trocada.
 6. Registrar em `episodios.md`, commit e push (autoria genérica; nunca dados pessoais).
 7. `vidiq_video_upload` com a URL raw.githubusercontent.com do vídeo, depois `vidiq_social_post_draft_create`: canal UCTjYxAPBsPj93U2xZ_whxrg, público, categoria 15, 19h de São Paulo, descrição + `#shorts #gatos #humor #gateiros`.
