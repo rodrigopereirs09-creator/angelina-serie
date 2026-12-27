@@ -1,0 +1,37 @@
+# Como fazer um episódio de "A Vida Segundo Angelina"
+
+Público: adultos que têm gato. Humor da vida real com gato, sem cara de historinha infantil.
+Formato: vertical 1080x1920, 25 a 45 segundos, 6 a 8 cenas, 8 a 13 falas curtas.
+
+## Personagens
+- A = Angelina: gata cinza, peito e patas brancas, coleira vermelha. Sapeca, dona da casa, nunca culpada.
+- R = Rodrigo: óculos redondo, barba, suéter claro. Tenta mandar, sempre perde.
+- C = Camila: cabelo comprido, óculos gatinho verde, vestido verde. Quase sempre defende a gata.
+- V = veterinária (usa a voz da Angelina, o tom é corrigido sozinho). W = aluno (voz Diego).
+
+## Limites
+Só situações leves de casa e gato. Nada de marcas, famosos, política, religião, saúde, dinheiro real, brigas de casal, gato machucado, palavrão, nem fatos da vida ou do trabalho deles que não estejam em episódios já publicados.
+
+## Roteiro
+1. Começar com ação ou frase forte no primeiro segundo. Título em 2 linhas curtas.
+2. Uma situação só, escalada em 3 passos, virada no fim. Pode citar episódios antigos (Cleide, a mosca).
+3. Não repetir tema nem fala de `episodios.md`. Falas inéditas e naturais, português do Brasil falado.
+4. A última cena (END, "Tchau, humano! Segue a gente!") entra sozinha.
+
+## Passos
+1. Escrever `motor/novo.js` com `EPS.novo={t:[linha1,linha2],mus:0..9,sc:[cenas]}`. Exemplos completos de cena: `EPS.copo` até `EPS.jantar` em `motor/ep.js`.
+   - Cena: `{m:clima, d:duração mínima opcional, L:[[quem,texto,pausa opcional]], x:S=>[[efeito,tempo]], f(e,S){desenho}}`. `e` = segundos na cena; `S.a[i]`/`S.b[i]` = início/fim da fala i.
+   - Climas: sneak, drama, cute, win, office, panic, sleep, sad, none.
+   - Efeitos: pop slide fall crash boing pour chime yawn paf type zoom drip splash buzz creak door engine nhac burp scratch wood.
+   - Cenários: coz() sala() bedroom(noite) hall() tiles() kit(); objetos: sofa pic clock pillow duvet door tub bowl box castle carrier laptop desk glass.
+   - Angelina: sit walk run loaf rei back splay lickpose head clo. Pessoas: person('R'|'C'|'V',x,y,escala,{e,brow,gx,gy,mouth,wide,lid,arm}).
+   - Legenda ocupa y de 1400 a 1600: não pôr rosto nem ação importante ali. Título ocupa y de 130 a 460 nos 2 primeiros segundos.
+2. Vozes no vidIQ, `vidiq_voiceover_generate` com `dialogue` (um turno por fala, na ordem, com a fala final do END por último).
+   - Angelina 33B4UnXyTNbgLmdEDh5P | Rodrigo CstacWqMhJQlnfLPxRG4 | Camila RGymW84CSmfVugnA5tvA | Diego rpNe0HOx7heUulPiOEaG
+   - Emoção em inglês entre colchetes no início do turno: [childlike, playful] [whispers] [giggles] [indignant] [laughs]. Os colchetes não vão para `novo.js`.
+   - Só créditos grátis: `vidiq_daily_credits_claim` e depois `quoteOnly`. Teto de 12 créditos por episódio.
+3. Baixar o mp3 (assets.vidiq.com) e rodar `motor/fazer.sh fala.mp3 "dur1,dur2,..." NN-nome-do-episodio`.
+4. Abrir `motor/folha.jpg` e conferir: ninguém cortado, legenda legível, cena bate com a fala. Corrigir e rodar de novo.
+5. Conferir as falas por transcrição (faster-whisper, modelo small). Fala que não bater é regravada ou trocada.
+6. Registrar em `episodios.md`, commit e push (autoria genérica; nunca dados pessoais).
+7. `vidiq_video_upload` com a URL raw.githubusercontent.com do vídeo, depois `vidiq_social_post_draft_create`: canal UCTjYxAPBsPj93U2xZ_whxrg, público, categoria 15, 19h de São Paulo, descrição + `#shorts #gatos #humor #gateiros`.

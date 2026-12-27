@@ -1,0 +1,9 @@
+vo/
+vo.json
+lines.json
+score.json
+*.wav
+*.mp3
+v_*.mp4
+*.jpg
+__pycache__/
