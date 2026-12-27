@@ -10,9 +10,10 @@ Formato: vertical 1080x1920, 25 a 45 segundos, 6 a 8 cenas, 8 a 13 falas curtas.
 - V = veterinária (usa a voz da Angelina, o tom é corrigido sozinho). W = aluno (voz Diego).
 
 ## Limites
-Só situações leves de casa e gato. Nada de marcas, famosos, política, religião, saúde, dinheiro real, brigas de casal, gato machucado, palavrão, nem fatos da vida ou do trabalho deles que não estejam em episódios já publicados.
+Só situações leves de casa e gato. Nada de marcas, famosos, política, religião, saúde, dinheiro real, brigas de casal, gato machucado, palavrão, nem fatos da vida ou do trabalho deles que não estejam em `ideias.md` ou em episódios já publicados. Obedecer à regra do fim de `ideias.md`.
 
 ## Roteiro
+0. Escolher o tema em `ideias.md` antes de inventar outro, e marcar lá o episódio em que foi usado.
 1. Começar com ação ou frase forte no primeiro segundo. Título em 2 linhas curtas.
 2. Uma situação só, escalada em 3 passos, virada no fim. Pode citar episódios antigos (Cleide, a mosca).
 3. Não repetir tema nem fala de `episodios.md`. Falas inéditas e naturais, português do Brasil falado.
