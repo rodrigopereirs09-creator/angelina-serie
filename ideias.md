@@ -8,7 +8,13 @@ Usar primeiro estas ideias, uma por episódio e alternando os temas. Marcar com 
 | Inspeciona todas as encomendas que chegam | alfândega da Angelina: carimba, apreende e cobra taxa em sachê; aprova a caixa e reprova o produto | |
 | Fica na porta do banheiro enquanto eles tomam banho | segurança particular; acha que eles estão sendo afogados e monta o resgate; cobra relatório na saída | |
 | Corre pela casa à noite | corrida oficial da madrugada com narração; treino para uma olimpíada secreta; foge de nada e vence | |
+| Tem medo de aspirador de pó | o aspirador é um dragão que mora no armário; ela dá ordens até ele ligar; tenta assinar um tratado de paz | |
+| Odeia tosar o pelo | a tosa é um atentado à realeza; sai do salão de touca; exige indenização em frango | |
+| Pesa quase 7 kg | "é pelo"; a balança está quebrada; chama a dieta de boato | |
+| Tem 6 anos | se acha uma senhora experiente e dá conselhos de vida aos humanos; exige festa de rainha | |
 
-Cenários novos a desenhar: janela com mar e navio, pizza na mesa, caixas de entrega, porta do banheiro, corredor à noite.
+Cenários novos a desenhar: janela com mar e navio, pizza na mesa, caixas de entrega, porta do banheiro, corredor à noite, aspirador, mesa de tosa, balança.
 
 Regra: a casa fica "na praia" e só. Nunca citar cidade, bairro, prédio, andar, nome de navio, horário de rotina nem dizer que a casa está vazia. Em encomendas, nada de etiqueta, endereço ou marca.
+
+Cuidado com a Angelina: ela tem dor nas costas. Isso não é piada nem tema. Não mostrar dor, queda, tombo dela, puxão, gente segurando à força ou susto de propósito como algo engraçado. A graça do peso é a vaidade dela, nunca humilhação. No medo do aspirador, ela sempre termina vencendo ou acolhida.
