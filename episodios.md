@@ -1,4 +1,5 @@
 # Episódios
+(Os episódios longos estão em `longo/LONGOS.md`.)
 | Nº | Título na tela | Tema | Publicação |
 |---|---|---|---|
 | 1 | O Crime do Copo | derruba o copo, culpa a gravidade | 27/12/2026 |

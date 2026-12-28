@@ -1,0 +1,9 @@
+EPS.novo.sc.push(FIM);
+window.lines=()=>({novo:EPS.novo.sc.map(s=>(s.L||[]).map(l=>[l[0],l[1]]))});
+plan=function(id){if(window.PL)return PL;const v=VO[id]||[];let t=0;const r=EPS[id].sc.map((s,i)=>{const S={a:[],b:[]};let q=.18;(s.L||[]).forEach((l,j)=>{q+=l[2]??.16;S.a.push(q);q+=(v[i]&&v[i][j]?v[i][j].d:l[1].length*.07);S.b.push(q)});S.b0=s.d||0;S.d=Math.max(s.d||0,(s.L||[]).length?q+(s.m=='sleep'?1.5:1.0):0);S.d=Math.ceil((S.d+(s.d<3?0:.6))*12)/12;S.t=t;t+=S.d;S.s=s;S.i=i;return S});{const tot=t,alvo=490;if(tot<alvo){const k=(alvo-tot)/(r.length-1);let u=0;for(const S of r){S.t=u;if(S!==r[r.length-1])S.d=Math.ceil((S.d+k)*12)/12;u+=S.d}}}if(VO[id])window.PL=r;return r};
+window.score=id=>{const p=plan(id);return{mus:EPS[id].mus||0,dur:p[p.length-1].t+p[p.length-1].d,sc:p.map(S=>({t:S.t,d:S.d,m:S.s.m,a:S.a,x:(S.s.x?S.s.x(S):[]).map(q=>[q[0],S.t+q[1]*((S.s.L||[]).length?1:S.d/S.b0)])}))}};
+window.frame=(id,t)=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;const T=Math.floor(t*12+.01)/12;B=1+Math.floor(t*8)%6;ID=0;const p=plan(id);let S=p[0];for(const q of p)if(T>=q.t-1e-6)S=q;const e=Math.max(0,T-S.t);for(const k in CUR)CUR[k]=0;const v=(VO[id]||[])[S.i]||[];let cur=-1;(S.s.L||[]).forEach((l,j)=>{if(e>=S.a[j]-.05&&e<S.b[j]+.25)cur=j;if(e>=S.a[j]&&e<S.b[j])CUR[l[0]]=v[j]?(v[j].env[Math.floor((e-S.a[j])*12)]||0):.5+.4*sin(e*20)});
+ c.save();S.s.f((S.s.L||[]).length?e:e*Math.min(1,S.b0/S.d),S);c.restore();c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
+ if(cur>=0){const l=S.s.L[cur],z=66,r=wrap(l[1],z,1500),k=bk((e-S.a[cur]+.05)/.16);r.forEach((q,i)=>txt(q,960,1022-(r.length-1-i)*z*1.1,z,CL[l[0]],{st:INK,sw:22,s:Math.max(.2,k)}))}
+ return cv.toDataURL('image/jpeg',.93)};
+window.capa=()=>{B=1;ID=0;for(const k in CUR)CUR[k]=0;c.setTransform(1,0,0,1,0,0);c.save();EPS.novo.capa(1);c.restore();return cv.toDataURL('image/png')};

@@ -13,6 +13,9 @@ Usar primeiro estas ideias, uma por episódio e alternando os temas. Marcar com 
 | Odeia tosar o pelo | a tosa é um atentado à realeza; sai do salão de touca; exige indenização em frango | |
 | Pesa quase 7 kg | "é pelo"; a balança está quebrada; chama a dieta de boato | |
 | Faz acupuntura | é o dia de spa da rainha: roupão, música calma e ninguém fala com ela; os humanos querem uma sessão também e ela não divide a vaga; volta zen por três minutos | |
+| Morde o pé deles à noite e provoca | usado no longo e1; em Shorts: contagem regressiva para o dedinho sair do cobertor; ela finge que dorme em cima do pé | L2 |
+| Corre atrás da borboleta de brinquedo | usado no longo e2; em Shorts: ela leva a borboleta para jantar | L3 |
+| Encara os pombos na janela | usado no longo e3; em Shorts: ela ensina o pombo a miar | L4 |
 | Tem 6 anos | se acha uma senhora experiente e dá conselhos de vida aos humanos; exige festa de rainha | |
 
 Cenários novos a desenhar: janela com mar e navio, pizza na mesa, caixas de entrega, porta do banheiro, corredor à noite, quarto de manhã com papel picado e objetos no chão, aspirador, mesa de tosa, balança.
