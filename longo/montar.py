@@ -43,9 +43,4 @@ sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','l.txt','-i','
 sp.run(['ffmpeg','-v','error','-y','-i','capa.png','-vf','scale=1280:720','-q:v','3',f'saida/{EP}-capa.jpg'],check=True)
 sp.run(['ffmpeg','-v','error','-y','-i',o,'-vf','fps=1/7,scale=320:-2,tile=8x9','-frames:v','1',f'saida/{EP}-folha.jpg'],check=True)
 print(sp.run(['ffprobe','-v','error','-show_entries','format=duration,size','-of','csv=p=0',o],capture_output=True,text=True).stdout.strip(),o)
-if not PREV:
-    a=corte.pcm(o);X=[];T=[]
-    for (i,j,w,t) in F:
-        z=s['sc'][i]['t']+s['sc'][i]['a'][j];X.append(a[int(max(0,z-.1)*16000):int((z+out[i][j]['d']+.15)*16000)]);T.append(t)
-    r=corte.confere(X,T);ok=sum(x[0]>=.6 for x in r)/len(r)
-    open(f'saida/{EP}-falas.txt','w').write('\n'.join(map(str,sorted(r))));print('falas reconhecidas',round(ok*100),'%');print(*[x for x in sorted(r) if x[0]<.6],sep='\n')
+if not PREV:print('AGORA: python3 confere.py',EP)

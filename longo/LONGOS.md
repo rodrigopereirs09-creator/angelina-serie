@@ -33,7 +33,7 @@ Fim de toda descrição: linha em branco e `#gatos #humor #gateiros #desenhoanim
 2. `vidiq_daily_credits_claim`. Depois `vidiq_voiceover_generate` com `dialogue` = conteúdo exato de `longo/falas_<ep>.json` e `quoteOnly: true`. Se passar de 20 créditos ou do saldo, parar. Nunca comprar nada.
 3. Gerar com `maxCredits` igual à cotação. Acompanhar com `vidiq_job_poll` e salvar o JSON do resultado em `res.json`.
 4. Baixar o `audioUrl` (assets.vidiq.com) como `fala.mp3`. `pip install --break-system-packages faster-whisper` se faltar.
-5. `cd longo && python3 montar.py <ep> fala.mp3 res.json` (leva uns 8 minutos; rodar em segundo plano e acompanhar).
+5. `cd longo && python3 montar.py <ep> fala.mp3 res.json` (leva uns 8 minutos; usar timeout de 600000 ou segundo plano) e depois `python3 confere.py <ep>` (uns 3 minutos).
 6. Conferir: `saida/<ep>-folha.jpg`, duração de 485 s ou mais e pelo menos 85% de falas reconhecidas. Palavra curta ("Três!") que a transcrição escreve diferente não é erro. Fala trocada, cortada ou no lugar errado é.
 7. O vídeo precisa ter menos de 95 MB para o GitHub. Subir num ramo novo `envio-<ep>` (`saida/<ep>.mp4` e capa), nunca no `main`.
 8. `vidiq_video_upload` com a URL raw do ramo. `vidiq_upload_image` com a capa. `vidiq_social_post_draft_create`: canal UCTjYxAPBsPj93U2xZ_whxrg, público, categoria 15, capa em `thumbnailImageId`, 12h de São Paulo do dia seguinte.
