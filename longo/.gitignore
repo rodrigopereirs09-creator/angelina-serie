@@ -16,3 +16,7 @@ p.wav
 q.wav
 abc.jpg
 !saida/*-capa.jpg
+
+saida/*.mp4
+res.json
+m.log
