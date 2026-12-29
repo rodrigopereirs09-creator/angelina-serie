@@ -4,7 +4,7 @@ O desenho, a trilha, os efeitos, as legendas e as capas estão prontos. Falta s�
 
 | Arquivo | Nº | Título no YouTube | Situação | Publicação |
 |---|---|---|---|---|
-| e1 | L2 | Tem um monstro na nossa cama. A gata jura que tem. | com voz, envio marcado (ainda não publicado) | 29/12/2026, 12h |
+| e1 | L2 | Tem um monstro na nossa cama. A gata jura que tem. | com voz, envio marcado (ainda não publicado) | 29/12/2026, 5h12 |
 | e2 | L3 | Sumiu a borboleta dela. Todo mundo virou suspeito. | sem voz | |
 | e3 | L4 | A gata declarou guerra aos pombos da janela | sem voz | |
 | e4 | L5 | 3 da manhã: a corrida que ninguém pediu | sem voz | |
