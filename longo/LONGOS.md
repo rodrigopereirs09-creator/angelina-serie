@@ -4,7 +4,7 @@ O desenho, a trilha, os efeitos, as legendas e as capas estão prontos. Falta s�
 
 | Arquivo | Nº | Título no YouTube | Situação | Publicação |
 |---|---|---|---|---|
-| e1 | L2 | Tem um monstro na nossa cama. A gata jura que tem. | sem voz | |
+| e1 | L2 | Tem um monstro na nossa cama. A gata jura que tem. | com voz, envio marcado (ainda não publicado) | 29/12/2026, 12h |
 | e2 | L3 | Sumiu a borboleta dela. Todo mundo virou suspeito. | sem voz | |
 | e3 | L4 | A gata declarou guerra aos pombos da janela | sem voz | |
 | e4 | L5 | 3 da manhã: a corrida que ninguém pediu | sem voz | |
@@ -39,3 +39,5 @@ Fim de toda descrição: linha em branco e `#gatos #humor #gateiros #desenhoanim
 8. `vidiq_video_upload` com a URL raw do ramo. `vidiq_upload_image` com a capa. `vidiq_social_post_draft_create`: canal UCTjYxAPBsPj93U2xZ_whxrg, público, categoria 15, capa em `thumbnailImageId`, 12h de São Paulo do dia seguinte.
 9. Conferir o rascunho e publicar com `vidiq_social_post_publish`. O vidIQ grátis aceita 3 envios por dia: se recusar por limite, tentar de novo às 5h10.
 10. Atualizar a tabela acima (com voz, data) no `main`, commit com autoria genérica e push.
+
+**Cuidado com o horário:** em 28/12 o vidIQ aceitou o `publishAt` do rascunho, mas ele sumia ao reler com `vidiq_social_post_draft_get`. Se acontecer de novo, não publicar antes da hora: marcar com `send_later` para 12h e publicar nesse momento.
