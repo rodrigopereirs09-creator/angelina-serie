@@ -5,7 +5,7 @@ O desenho, a trilha, os efeitos, as legendas e as capas estão prontos. Falta s�
 | Arquivo | Nº | Título no YouTube | Situação | Publicação |
 |---|---|---|---|---|
 | e1 | L2 | Tem um monstro na nossa cama. A gata jura que tem. | publicado | 29/12/2026, https://www.youtube.com/watch?v=fRnhqGogMgA |
-| e2 | L3 | Sumiu a borboleta dela. Todo mundo virou suspeito. | com voz, rascunho pronto no vidIQ | 30/12/2026 às 12h (publicação pela sessão, via send_later) |
+| e2 | L3 | Sumiu a borboleta dela. Todo mundo virou suspeito. | publicado | 30/12/2026, https://www.youtube.com/watch?v=Kdre3iUTlGY |
 | e3 | L4 | A gata declarou guerra aos pombos da janela | sem voz | |
 | e4 | L5 | 3 da manhã: a corrida que ninguém pediu | sem voz | |
 | e5 | L6 | A gata avaliou o nosso trabalho. Fomos demitidos. | sem voz | |
