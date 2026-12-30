@@ -29,6 +29,11 @@ def corta(mp3,textos,inicios):
         lo=max(C[-1]+.25,st[i]-.45);hi=max(lo+.05,st[i]+.12);x=e[int(lo*16000):int(hi*16000)]
         # meio do trecho mais silencioso
         q=np.where(x<=x.min()*1.6+1e-4)[0];C.append(lo+float(np.median(q))/16000)
+        # se ha silencio de verdade logo antes do inicio dado pelo vidIQ, ele vale mais que o alinhamento
+        # (o alinhamento pode cortar dentro da fala anterior: "Oi, | meu amor!")
+        l2=max((C[-2] if len(C)>1 else 0)+.2,inicios[i]-.35);x=e[int(l2*16000):int((inicios[i]+.1)*16000)]
+        if len(x) and x.min()<.003:
+            q=np.where(x<=max(x.min()*1.6,.003))[0];C[-1]=l2+float(np.median(q))/16000
     C.append(len(a)/16000);print('falas sem alinhamento direto:',n);return list(zip(C[:-1],C[1:]))
 def confere(audios16,textos):
     r=[]
