@@ -1,5 +1,23 @@
+# Fila de Shorts (usar primeiro, de cima para baixo)
+Em 31/12/2026 o Rodrigo encerrou os episódios longos e pediu essas histórias em Shorts. Cada linha é um episódio completo, com começo e fim próprios, no formato do COMO-FAZER.md (25 a 30 s, 6 a 9 falas). Não cortar os vídeos longos: desenhar de novo na vertical, com falas reescritas para caber. Marcar o número do episódio quando usar. Só depois desta fila voltar para a tabela de hábitos.
+
+| História | Gancho (1ª fala e imagem) | Escalada | Virada | Usado em |
+|---|---|---|---|---|
+| Avaliação dos funcionários | "Vocês estão demitidos.", ela atrás da mesa | nota da Camila: 10; do Rodrigo: 2, porque reclama | ela não sabe abrir o sachê e recontrata os dois | |
+| Corrida das 3 da manhã | "Largou!", ela disparada no corredor, narração do Diego | sofá, tapete, drible no Rodrigo no escuro | ela cruza a linha: "Quero agradecer a mim." | |
+| O Pezão | "Peguei o monstro!", mordendo o pé no cobertor | cinco cabeças e nenhum olho; ele põe meia, "trocou de pele" | "Amanhã eu mordo só para conferir." | |
+| Pombos na janela | "Isso é guerra.", cara a cara com o pombo | rugido que sai "éh éh éh"; o pombo pergunta se ela engasgou | eles vêm todo dia ver a novela dela | |
+| Sumiu a borboleta | "Ninguém sai desta casa!", de lupa | interroga o Rodrigo; a Camila chama de amor e é inocente | estava embaixo dela: "Eu me perdoo." | |
+| O navio veio me buscar | "Chegou meu transporte.", navio na janela | mala com sachê; despedida da Cleide | chega a pizza de frango e ela desiste | |
+| Fiscal da pizza | "Afastem-se da caixa.", em cima da pizza | oito fatias, quatro para cada um: "Errado." | "Tem ração.", ela responde aos dois | |
+| Alfândega das encomendas | "Esta caixa está detida.", pata na caixa | inspeção e taxa em sachê | forrou a caixa com o vestido novo | |
+| Resgate no banheiro | "Ele entrou seco!", na porta do banheiro | ouve a água, chama reforço, exige relatório | "Por vontade própria?!" | |
+| O dragão do armário | "Eu sei que você respira.", diante do aspirador desligado | cochicha e propõe um tratado de paz | assina com a pata e fica com o armário | |
+| Despertador de três níveis | "Etapa um: barulho.", pata no objeto | papel rasgado, porta batendo | eles levantam: "Atraso de onze minutos." | |
+| O monstro peludo | "Tem algo me seguindo.", olhando para trás | ela foge e ele acompanha cada passo | é o próprio rabo | |
+
 # Banco de ideias (hábitos reais da Angelina)
-Usar primeiro estas ideias, uma por episódio e alternando os temas. Marcar com o número do episódio quando usar. Um hábito pode voltar depois de 10 episódios, com outra história.
+Usar estas ideias depois da fila acima, uma por episódio e alternando os temas. Marcar com o número do episódio quando usar. Um hábito pode voltar depois de 10 episódios, com outra história.
 
 | Hábito real | Ângulos possíveis | Usado em |
 |---|---|---|

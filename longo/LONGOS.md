@@ -1,3 +1,5 @@
+**ENCERRADO em 31/12/2026 a pedido do Rodrigo: não produzir mais episódios longos. e4 e e5 viraram Shorts (fila em `ideias.md`).**
+
 # Episódios longos (horizontal, 8 a 10 minutos)
 O desenho, a trilha, os efeitos, as legendas e as capas estão prontos. Falta só a voz: um episódio por noite, com os 20 créditos grátis do dia (entram às 21h de São Paulo).
 **Nunca menos de 8 minutos**: o Rodrigo quer monetizar. O motor já garante o mínimo e o `montar.py` para se ficar menor.
@@ -7,8 +9,8 @@ O desenho, a trilha, os efeitos, as legendas e as capas estão prontos. Falta s�
 | e1 | L2 | Tem um monstro na nossa cama. A gata jura que tem. | publicado | 29/12/2026, https://www.youtube.com/watch?v=fRnhqGogMgA |
 | e2 | L3 | Sumiu a borboleta dela. Todo mundo virou suspeito. | publicado | 30/12/2026, https://www.youtube.com/watch?v=Kdre3iUTlGY |
 | e3 | L4 | A gata declarou guerra aos pombos da janela | publicado | 31/12/2026, https://www.youtube.com/watch?v=drET3Jm_q2M |
-| e4 | L5 | 3 da manhã: a corrida que ninguém pediu | sem voz | |
-| e5 | L6 | A gata avaliou o nosso trabalho. Fomos demitidos. | sem voz | |
+| e4 | L5 | 3 da manhã: a corrida que ninguém pediu | cancelado, vira Short | |
+| e5 | L6 | A gata avaliou o nosso trabalho. Fomos demitidos. | cancelado, vira Short | |
 
 (L1 é "O Navio", feito e publicado em outro lugar.)
 

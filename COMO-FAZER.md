@@ -13,7 +13,7 @@ Formato: vertical 1080x1920, 25 a 30 segundos no total, já com a tela final (ce
 Só situações leves de casa e gato. Nada de marcas, famosos, política, religião, saúde, dinheiro real, brigas de casal, gato machucado, palavrão, nem fatos da vida ou do trabalho deles que não estejam em `ideias.md` ou em episódios já publicados. Obedecer à regra do fim de `ideias.md`.
 
 ## Roteiro
-0. Escolher o tema em `ideias.md` antes de inventar outro, e marcar lá o episódio em que foi usado.
+0. Pegar a primeira história livre da "Fila de Shorts" de `ideias.md` e marcar lá o episódio em que foi usada. Só Shorts: não fazer mais episódios longos.
 1. Gancho: a cena 1 já mostra a Angelina aprontando ou diante do problema, com movimento no primeiro segundo. A primeira fala é dela, tem até 6 palavras e já entra no conflito. Proibido abrir com "Oi", "Boa noite", "Eu sou a Angelina", explicação do cenário, conversa só dos humanos ou tela escura e parada. Título em 2 linhas curtas.
    - Bom: "Um centímetro." com a pata no copo. Ruim: "Boa noite. Eu sou a Angelina. E este é um copo."
    - O título do vídeo no YouTube cria curiosidade e não entrega o final.
@@ -39,3 +39,4 @@ Só situações leves de casa e gato. Nada de marcas, famosos, política, religi
 5. Conferir as falas por transcrição (faster-whisper, modelo small). Fala que não bater é regravada ou trocada.
 6. Registrar em `episodios.md`, commit e push (autoria genérica; nunca dados pessoais).
 7. `vidiq_video_upload` com a URL raw.githubusercontent.com do vídeo, depois `vidiq_social_post_draft_create`: canal UCTjYxAPBsPj93U2xZ_whxrg, público, categoria 15, 19h de São Paulo, descrição + `#shorts #gatos #humor #gateiros`.
+   - Ao reler o rascunho, o vidIQ pode mostrar o horário vazio mesmo com ele guardado. Conferir a data na resposta da criação do rascunho e, depois de publicar, no status.
