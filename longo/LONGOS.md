@@ -6,7 +6,7 @@ O desenho, a trilha, os efeitos, as legendas e as capas estão prontos. Falta s�
 |---|---|---|---|---|
 | e1 | L2 | Tem um monstro na nossa cama. A gata jura que tem. | publicado | 29/12/2026, https://www.youtube.com/watch?v=fRnhqGogMgA |
 | e2 | L3 | Sumiu a borboleta dela. Todo mundo virou suspeito. | publicado | 30/12/2026, https://www.youtube.com/watch?v=Kdre3iUTlGY |
-| e3 | L4 | A gata declarou guerra aos pombos da janela | com voz, envio marcado (ramo envio-e3) | 31/12/2026, 12h |
+| e3 | L4 | A gata declarou guerra aos pombos da janela | publicado | 31/12/2026, https://www.youtube.com/watch?v=drET3Jm_q2M |
 | e4 | L5 | 3 da manhã: a corrida que ninguém pediu | sem voz | |
 | e5 | L6 | A gata avaliou o nosso trabalho. Fomos demitidos. | sem voz | |
 
@@ -43,3 +43,4 @@ Fim de toda descrição: linha em branco e `#gatos #humor #gateiros #desenhoanim
 **Cuidado com o horário:** em 28/12 o vidIQ aceitou o `publishAt` do rascunho, mas ele sumia ao reler com `vidiq_social_post_draft_get`. Se acontecer de novo, não publicar antes da hora: marcar com `send_later` para 12h e publicar nesse momento.
 Em 29/12 aconteceu de novo com o e2, mesmo regravando o horário com `draft_update`.
 Em 30/12 o horário sumiu também com o e3: envio marcado com `send_later` para as 12h.
+Em 31/12 o vidIQ recusou publicar às 12h00 porque o `publishAt` do e3 já tinha passado: ele estava guardado, só não aparecia na leitura. Ao publicar na hora, antes tirar o horário com `draft_update` (`publishAt: null`, `privacyStatus: public` e os demais campos) e usar a revisão nova.
