@@ -20,3 +20,4 @@
 | 16 | Escola de Gato | ela ensina o Ted a ser gato; ele derruba o copo | 11/01/2027 |
 | 17 | Esconde-Esconde | ele procura a tarde toda enquanto ela dorme | 12/01/2027 |
 | 18 | Presa no Sofá | ele dorme em cima dela e ela não quer admitir que gosta | 13/01/2027 |
+| 19 | Foto de Família | todos juntos tentando tirar uma foto; ela assume a câmera | 14/01/2027 |

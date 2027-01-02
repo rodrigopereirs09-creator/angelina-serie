@@ -1,0 +1,74 @@
+{
+ "speakers": [
+  {
+   "name": "Angelina",
+   "voiceId": "33B4UnXyTNbgLmdEDh5P"
+  },
+  {
+   "name": "Will",
+   "voiceId": "CstacWqMhJQlnfLPxRG4"
+  },
+  {
+   "name": "Diego",
+   "voiceId": "rpNe0HOx7heUulPiOEaG"
+  },
+  {
+   "name": "Roberta",
+   "voiceId": "RGymW84CSmfVugnA5tvA"
+  }
+ ],
+ "turns": [
+  {
+   "speakerName": "Angelina",
+   "text": "[indignant] Foto de família? Sem cachê?"
+  },
+  {
+   "speakerName": "Will",
+   "text": "[excited] Todo mundo junto! Dez segundos!"
+  },
+  {
+   "speakerName": "Roberta",
+   "text": "[cheerful] Olha o passarinho!"
+  },
+  {
+   "speakerName": "Angelina",
+   "text": "[excited] Passarinho? Onde?!"
+  },
+  {
+   "speakerName": "Diego",
+   "text": "Ted, parado!"
+  },
+  {
+   "speakerName": "Will",
+   "text": "[childlike, excited] Parei! Parei aqui! E aqui!"
+  },
+  {
+   "speakerName": "Roberta",
+   "text": "[warm] Agora vai! Sorriam!"
+  },
+  {
+   "speakerName": "Will",
+   "text": "[sneezes] A... atchim!"
+  },
+  {
+   "speakerName": "Roberta",
+   "text": "[sighs] Trinta fotos e nenhuma presta."
+  },
+  {
+   "speakerName": "Angelina",
+   "text": "Amadores. Deixa comigo."
+  },
+  {
+   "speakerName": "Will",
+   "text": "[childlike, excited] Ficou linda, rainha!"
+  },
+  {
+   "speakerName": "Angelina",
+   "text": "[proud] Eu sei. Cortei vocês um pouquinho."
+  },
+  {
+   "speakerName": "Angelina",
+   "text": "[playful] Tchau, humano! Segue a gente!"
+  }
+ ]
+}

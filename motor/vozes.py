@@ -17,6 +17,7 @@ def limpa(y):  # corta as pontas e nivela sem saturar
 def trim(y):
     e=np.sqrt(np.convolve(y**2,np.ones(882)/882,'same'));n=np.where(e>max(.004,e.max()*.03))[0];a,b=max(0,n[0]-900),n[-1]+3000;y=y[a:b];e=e[a:b][:len(y)];r=np.sqrt((y[e>.3*e.max()]**2).mean());y=np.tanh(y/r*.17);k=min(900,len(y)//4);y[-k:]*=np.linspace(1,0,k);return y
 s.run(['rm','-rf','vo']);os.makedirs('vo');X=rd(sys.argv[1]);D=[float(x) for x in sys.argv[2].split(',')];L=json.load(open('lines.json'))['novo']
+if any(w=='C' for r in L for w,_ in r):VS['M']=.93  # Camila e M usam a mesma voz: na mesma historia, M fica um pouco mais grave
 assert len(D)==sum(len(r) for r in L),('turnos',len(D),'falas',sum(len(r) for r in L))
 t=0;it=iter(D);out=[]
 for i,r in enumerate(L):
