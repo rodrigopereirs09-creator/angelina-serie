@@ -35,7 +35,7 @@ Só situações leves de casa e gato. Nada de marcas, famosos, política, religi
    - Legenda ocupa y de 1400 a 1600: não pôr rosto nem ação importante ali. Título ocupa y de 130 a 460 nos 2 primeiros segundos.
 2. Vozes no vidIQ, `vidiq_voiceover_generate` com `dialogue` (um turno por fala, na ordem, com a fala final do END por último).
    - Angelina 33B4UnXyTNbgLmdEDh5P | Rodrigo CstacWqMhJQlnfLPxRG4 | Camila RGymW84CSmfVugnA5tvA | Diego rpNe0HOx7heUulPiOEaG
-   - Ted usa a voz do Rodrigo, D usa a do Diego e M usa a da Camila: `vozes.py` muda o tom sozinho. No vidIQ, cada voz é um só `speaker`, mesmo fazendo dois personagens.
+   - Ted usa a voz do Rodrigo, D usa a do Diego e M usa a da Camila: `vozes.py` acerta sozinho. O Rodrigo aprovou em 01/01/2027: Ted só acelerado em 1.2 (tom e velocidade juntos), D e M naturais. Nunca esticar o áudio deles, porque fica robótico. No vidIQ, cada voz é um só `speaker`, mesmo fazendo dois personagens.
    - Emoção em inglês entre colchetes no início do turno: [childlike, playful] [whispers] [giggles] [indignant] [laughs]. Os colchetes não vão para `novo.js`.
    - Só créditos grátis: `vidiq_daily_credits_claim` e depois `quoteOnly`. Teto de 12 créditos por episódio.
 3. Baixar o mp3 (assets.vidiq.com) e rodar `motor/fazer.sh fala.mp3 "dur1,dur2,..." NN-nome-do-episodio`.
