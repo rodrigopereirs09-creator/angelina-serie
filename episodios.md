@@ -15,3 +15,8 @@
 | 11 | Quem Quebrou a Porta | quebra a porta do guarda-roupa | 06/01/2027 |
 | 12 | A Casinha Nova | mora no guarda-roupa | 07/01/2027 |
 | 13 | O Monstro do Guarda-Roupa | olhos no escuro | 08/01/2027 |
+| 14 | O Invasor Peludo | Ted chega de visita; ela reclama e sente falta | 09/01/2027 |
+| 15 | Joga a Bolinha | ela some com a bolinha e devolve escondida | 10/01/2027 |
+| 16 | Escola de Gato | ela ensina o Ted a ser gato; ele derruba o copo | 11/01/2027 |
+| 17 | Esconde-Esconde | ele procura a tarde toda enquanto ela dorme | 12/01/2027 |
+| 18 | Presa no Sofá | ele dorme em cima dela e ela não quer admitir que gosta | 13/01/2027 |

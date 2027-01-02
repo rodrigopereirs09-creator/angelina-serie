@@ -1,3 +1,15 @@
+# Angelina x Ted (alternar: um desta lista, um da Fila de Shorts)
+Em 01/01/2027 o Rodrigo pediu várias histórias com os dois. Marcar o episódio quando usar. Pirraça sempre de brincadeira: ninguém se machuca, ninguém morde, ninguém puxa rabo.
+
+| História | Gancho (1ª fala e imagem) | Escalada | Virada | Usado em |
+|---|---|---|---|---|
+| O pote errado | "Esse pote é meu.", Ted de cara na ração dela | ela vai provar a dele por vingança: "Horrível." | come tudo: "Estava horrível até o fim." | |
+| O alarme de quatro patas | "Alguém desliga isso.", Ted latindo para a campainha | late para o vento, para a geladeira e para a Cleide | ela solta um miado e ele a elege chefe de segurança | |
+| A janela é minha | "Fila única, por favor.", os dois disputando a janela | ele quer dar oi a cada pombo; ela quer guerra | os dois acabam olhando juntos o navio passar | |
+| O banho do Ted | "Hoje não sou eu.", ela assistindo de camarote | comenta o banho dele como jogo de futebol | ele se sacode e molha só ela | |
+| Passeio de coleira | "Ele sai amarrado e agradece.", ela na porta | ele volta contando da rua como um herói | ela pede: "Conta de novo a parte do frango." | |
+| O petisco | "Senta. Isso é humilhante.", Ted fazendo truques | dá a pata, rola e gira por um biscoito | ela senta uma vez e leva o pacote | |
+
 # Fila de Shorts (usar primeiro, de cima para baixo)
 Em 31/12/2026 o Rodrigo encerrou os episódios longos e pediu essas histórias em Shorts. Cada linha é um episódio completo, com começo e fim próprios, no formato do COMO-FAZER.md (25 a 30 s, 6 a 9 falas). Não cortar os vídeos longos: desenhar de novo na vertical, com falas reescritas para caber. Marcar o número do episódio quando usar. Só depois desta fila voltar para a tabela de hábitos.
 

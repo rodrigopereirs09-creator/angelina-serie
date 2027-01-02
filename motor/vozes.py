@@ -3,7 +3,7 @@ fala.mp3 = dialogo do vidIQ; numeros = duracao de cada turno (campo lines/durati
 Ordem dos turnos = ordem das falas em novo.js, com a fala final 'Tchau, humano! Segue a gente!' por ultimo."""
 import json,os,subprocess as s,sys,numpy as np
 from scipy.io import wavfile
-SR=44100;P={'A':1.2,'V':.93,'X':1.13,'W':1.08}
+SR=44100;P={'A':1.2,'V':.93,'X':1.13,'W':1.08,'T':1.42,'D':.9,'M':.9}
 def run(*a):s.run(['ffmpeg','-v','error','-y',*a],check=True)
 def rd(f):run('-i',f,'-ac','1','-ar',str(SR),'tmp.wav');return wavfile.read('tmp.wav')[1]/32768
 def pit(y,p):

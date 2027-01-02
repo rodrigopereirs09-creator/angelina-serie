@@ -2,7 +2,7 @@
 const W=1080,H=1920,cv=document.createElement('canvas');cv.width=W;cv.height=H;let c=cv.getContext('2d');
 const PI=Math.PI,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mix=(a,b,t)=>a+(b-a)*t,ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},eo=x=>1-Math.pow(1-cl(x),3),bk=x=>{x=cl(x)-1;return 1+2.9*x*x*x+1.9*x*x},sin=Math.sin,cos=Math.cos;
 const h=(a,b=0)=>{let x=Math.sin(a*127.1+b*311.7)*43758.5453;return x-Math.floor(x)};
-let B=0,ID=0;const CUR={A:0,R:0,C:0,V:0,W:0};const INK='#231d2b';
+let B=0,ID=0;const CUR={A:0,R:0,C:0,V:0,W:0,T:0,D:0,M:0};const INK='#231d2b';
 const P={g:'#6a7081',gd:'#4d5263',gl:'#868da0',far:'#474b5b',w:'#fbf6ec',ws:'#d9d3dc',ear:'#c08e8c',nose:'#33303d',y:'#d5d64a',y2:'#8fae35'};
 function sam(p,cls,st=9){const n=p.length,o=[];const J=ID++;const q=p.map((v,i)=>[v[0]+(h(i+J*13,B)-.5)*3,v[1]+(h(i+J*13+.5,B)-.5)*3,v[2]||0]);const T=i=>{if(q[i][2])return[0,0];const a=q[(i-1+n)%n],b=q[(i+1)%n];if(!cls&&(i==0||i==n-1))return[0,0];return[(b[0]-a[0])/6,(b[1]-a[1])/6]};
 for(let i=0;i<(cls?n:n-1);i++){const a=q[i],b=q[(i+1)%n],k=(i+1)%n,t=T(i),u=T(k),c1=[a[0]+t[0],a[1]+t[1]],c2=[b[0]-u[0],b[1]-u[1]],L=Math.hypot(b[0]-a[0],b[1]-a[1]),m=Math.max(2,Math.ceil(L/st));for(let j=0;j<m;j++){const s=j/m,r=1-s;o.push([0,1].map(d=>r*r*r*a[d]+3*r*r*s*c1[d]+3*r*s*s*c2[d]+s*s*s*b[d]))}}

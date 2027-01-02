@@ -1,0 +1,12 @@
+for(const k in EPS)if(k!='novo')delete EPS[k];
+// Angelina deitada com o Ted dormindo em cima do lombo
+const par=(e,o={},t={})=>{at(30,-110,.95,0,()=>loaf(e,{lid:0,blush:0,...o}));at(790,985-sin(e*2.1)*8,.74,.05,()=>tloaf(e,t))};
+EPS.novo={t:['PRESA','NO SOFÁ'],mus:3,sc:[
+{m:'drama',L:[['A','Socorro! Ele dormiu em mim!']],x:S=>[['boing',.05]],f(e){sala();sofa(-100);par(e,{pup:.12,mouth:CUR.A>.1?undefined:'o',gx:.8,ear:-.5})}},
+{m:'sneak',L:[['A','Se eu mexer a pata, ele acorda. Se ele acordar, quer brincar.']],f(e){clo(e,{pup:.3,gx:sin(e*3),lid:.15},'#5f8fc4','#6f9dd0')}},
+{m:'sneak',L:[['T','Bolinha... minha bolinha...',.9],['A','Quase.',.2]],x:S=>[['slide',.2]],f(e,S){sala();sofa(-100);const j=e<S.a[0]?-22*ss(0,.7,e):0;c.translate(j,0);par(e,{pup:e>S.a[0]?.1:.5,gx:1,gy:-.4,mouth:CUR.A>.1?undefined:e>S.a[0]?'o':'w'},{lid:1})}},
+{m:'cute',L:[['M','Ai, que amor! Tira uma foto!'],['D','Eles se adoram!']],x:S=>[['type',S.b[1]-.35]],f(e,S){sala();person('D',810,590,1,{e,brow:.8,gx:-.4,gy:.6,arm:[[-1,-250,620,-150,470]]});at(660,1060,1,-.08,()=>{shape([[-62,-110,1],[62,-110,1],[62,110,1],[-62,110,1]],'#2b2735',10);el(-26,-74,15,15,'#8fb6d8',6)});el(690,1100,40,36,'#d8a07c',9);person('M',290,610,1,{e,brow:.9,gx:.4,gy:.6,blush:1});if(e>S.b[1]-.3&&e<S.b[1]-.12){c.fillStyle='rgba(255,255,255,.85)';c.fillRect(-300,-300,1800,2600)}}},
+{m:'office',L:[['A','Apaga essa foto. Eu tenho uma reputação.']],f(e){rays('#e9a5c4','#f0b7d1',e);at(540,900,.9,-.04,()=>{shape([[-480,-470,1],[480,-470,1],[480,560,1],[-480,560,1]],'#fffaf0',14);c.save();c.beginPath();c.rect(-430,-420,860,790);c.clip();c.fillStyle='#a9d0c8';c.fillRect(-500,-500,1000,1000);at(-520,-880,.95,0,()=>par(1,{pup:.3,lid:.3,mute:1}));c.restore();txt('MELHORES AMIGOS',-110,464,66,'#c22f3d')});at(940,1420,.46,0,()=>sit({pup:.15,ear:-.5,lid:.35,gx:-1,gy:-1}))}},
+{m:'sleep',L:[['A','Só mais cinco minutos.',.3]],f(e){sala();sofa(-100);clock(780,420,'17:55',.8);par(e,{lid:CUR.A>.1?.7:1,pup:.5,blush:1,mouth:CUR.A>.1?undefined:'smile'})}},
+{m:'win',L:[['T','Acordei! Vamos brincar?'],['A','Não. Deita aí de novo.',.25]],x:S=>[['pop',.05]],f(e,S){sala();sofa(-100);at(30,-110,.95,0,()=>loaf(e,{lid:e>S.a[1]?.4:.8,pup:.5,gx:1,gy:-.5,blush:1,mouth:CUR.A>.1?undefined:'w'}));at(800,985-Math.abs(sin(e*9))*(e<S.a[1]?36:0),.7,0,()=>tsit({e,tongue:e<S.a[1],gx:-.7,gy:.6,wag:26}))}}],
+capa(e){sala();sofa(-100);par(e,{pup:.12,gx:.8,ear:-.5,mute:1,mouth:'o'})}};
